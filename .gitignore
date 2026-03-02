@@ -16,3 +16,7 @@ data/processed/*
 # Sistema
 .DS_Store
 Thumbs.db
+
+
+!notebooks/data/processed/TelecomX_Data_processed.csv
+
